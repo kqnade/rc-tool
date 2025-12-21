@@ -27,7 +27,7 @@ jobs:
         run: bun install
 
       - name: Build
-        run: bun run build
+        run: bun run build -- --publish never
 
       - name: Get current date
         id: date
